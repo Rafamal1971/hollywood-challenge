@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HOLLYWOOD CHALLENGE</title>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ margin:0;
+ min-height:100vh;
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ font-family:Arial,sans-serif;
+ color:white;
+ background:radial-gradient(circle at center,#159cff 0%,#0875d1 55%,#0052a5 100%);
+}
+
+.cover{
+ width:92%;
+ max-width:950px;
+ text-align:center;
+ padding:45px 25px;
+ border:3px solid #8bd4ff;
+ border-radius:25px;
+ background:linear-gradient(145deg,#087fdc,#0054ad);
+ box-shadow:0 0 35px #003d8099,inset 0 0 25px #ffffff20;
+}
+
+h1{
+ font-size:clamp(36px,7vw,72px);
+ margin:0 0 12px;
+ font-weight:900;
+ letter-spacing:2px;
+ text-shadow:0 4px 12px #003b77;
+}
+
+h2{
+ font-size:clamp(21px,4vw,34px);
+ margin:0 0 28px;
+ color:#d9f1ff;
+}
+
+.cinema{
+ font-size:clamp(55px,10vw,100px);
+ margin:15px 0 25px;
+ text-shadow:0 0 25px #bdeaff;
+}
+
+.phrase{
+ font-size:clamp(17px,3vw,25px);
+ font-weight:bold;
+ line-height:1.6;
+ margin:20px 0;
+}
+
+.question{
+ font-size:clamp(17px,3vw,23px);
+ font-style:italic;
+ margin:15px 0 30px;
+}
+
+button{
+ border:0;
+ border-radius:15px;
+ padding:17px 55px;
+ background:white;
+ color:#0064bd;
+ font-size:25px;
+ font-weight:900;
+ cursor:pointer;
+ box-shadow:0 5px 0 #b5dfff,0 8px 20px #003c77;
+}
+
+button:active{
+ transform:translateY(4px);
+ box-shadow:0 1px 0 #b5dfff;
+}
+</style>
+</head>
+
+<body>
+<div class="cover">
+
+<h1>HOLLYWOOD CHALLENGE</h1>
+<h2>EL RETO DE LAS 20 LETRAS</h2>
+
+<div class="cinema">🎬 🍿 🎞️</div>
+
+<div class="phrase">
+20 PELÍCULAS · 20 BANDAS SONORAS · 20 LETRAS
+</div>
+
+<div class="question">
+¿Serás capaz de descifrar el reto final?
+</div>
+
+<button onclick="alert('¡Hollywood Challenge está a punto de comenzar!')">
+COMENZAR
+</button>
+
+</div>
+</body>
+</html>
